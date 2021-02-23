@@ -1,1 +1,1 @@
-![Filosaurios](https://zh.wikipedia.org/wiki/Yee#/media/File:Yee_Oro.PNG)![](https://zh.wikipedia.org/wiki/Yee#/media/File:Yee_Oro.PNG)Welcome to the Filosaurios wiki!
+![](https://upload.wikimedia.org/wikipedia/zh/1/19/Yee_Oro.PNG)Welcome to the Filosaurios wiki!
