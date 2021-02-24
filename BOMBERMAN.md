@@ -1,0 +1,1 @@
+WIKI of Bomberman
