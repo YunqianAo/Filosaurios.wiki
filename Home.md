@@ -7,17 +7,13 @@
 ## Team Members
 
 ## Index
-1. [General analysis](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis)
 
-2. [Design](https://github.com/YunqianAo/Filosaurios/wiki/Design)
+[1. General analysis](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis)
 
-3. [UI](https://github.com/YunqianAo/Filosaurios/wiki/UI)
+[2. Design](https://github.com/YunqianAo/Filosaurios/wiki/Design)
 
-4. [Audio](https://github.com/YunqianAo/Filosaurios/wiki/Audio)
+[3. UI](https://github.com/YunqianAo/Filosaurios/wiki/UI)
 
-5. [Art](https://github.com/YunqianAo/Filosaurios/wiki/Art)
+[4. Audio](https://github.com/YunqianAo/Filosaurios/wiki/Audio)
 
-
-6.
-
-7.
+[5. Art](https://github.com/YunqianAo/Filosaurios/wiki/Art)
