@@ -1,1 +1,1 @@
-https://giantbomb1.cbsistatic.com/uploads/scale_small/0/3413/236922-smash_tv.jpg
+![](https://giantbomb1.cbsistatic.com/uploads/scale_small/0/3413/236922-smash_tv.jpg)
