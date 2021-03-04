@@ -7,11 +7,11 @@
 ## Team Members
 [Yunqian Ao](https://github.com/YunqianAo)
 
-[Sergio Corona Gómez]()
+[Sergio Corona Gómez](Link perfil)
 
 [Enric Arxer Cortés](https://github.com/Luxary-92)
 
-[Luis Fernández Díaz]()
+[Luis Fernández Díaz](Link perfil)
 ## Index
 
 [1. General analysis](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis)
