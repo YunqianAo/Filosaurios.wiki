@@ -7,15 +7,15 @@
 ## Team Members
 
 ## Index
-1. [Art](https://github.com/YunqianAo/Filosaurios/wiki/Art)
+1. [General analysis]
+2.[Design]
 
-2.
+3.[UI]
 
-3.
+4.[Audio]
 
-4.
+5.[Art](https://github.com/YunqianAo/Filosaurios/wiki/Art)
 
-5.
 
 6.
 
