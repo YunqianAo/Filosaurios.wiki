@@ -9,7 +9,7 @@
 ## Index
 1.[General analysis](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis)
 
-2.[Design]
+2.[Design](https://github.com/YunqianAo/Filosaurios/wiki/Design)
 
 3.[UI]
 
