@@ -1,1 +1,1 @@
-*[1. Home](https://github.com/YunqianAo/Filosaurios/wiki)
+[1. Home](https://github.com/YunqianAo/Filosaurios/wiki)
