@@ -7,7 +7,7 @@
 ## Team Members
 
 ## Index
-1. [General analysis]
+1.[General analysis]
 
 2.[Design]
 
