@@ -5,7 +5,10 @@
 ![](https://lh3.googleusercontent.com/proxy/cLSWlfKr52xRkH-Iy1hZrl7gplayO_zicf23p-ktdw7g4-hFyQ0BR8Ya6XhY5ocSJQXiefbjD9JK1spEY2GMQ1N30qJXPHa4G5oOquKu1idQ7wvD7WRGs6T502e20Ma6pZXA)
 
 ## Team Members
-
+[Yunqian Ao]()
+[Sergio Corona Gómez]()
+[Enric Arxer Cortés](https://github.com/Luxary-92)
+[Luis Fernández Díaz]()
 ## Index
 
 [1. General analysis](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis)
