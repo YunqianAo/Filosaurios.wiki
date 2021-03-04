@@ -1,5 +1,15 @@
 General analysis (15%):
 - Genre, similar games, market positioning (achievements, sales, awards).
+
+Genre
+Smash TV is Eugene Jarvis' spiritual successor to Robotron: 2084, an early Arcade game that is one of the first examples of the twin stick control method. Smash TV retains this same gameplay, using the left joystick to move and the right to shoot, allowing a player to move in one direction while firing in another.
+
+Similar games
+Total Carnage, a game that maintained the same control style and applied it to a vertical scrolling world, similar to Ikari Warriors or Mercs. There are plenty of references to Smash TV in Total Carnage.
+
+Market positioning
+Smash TV is part of Arcade Party Pak released for the PlayStation in 1999.It is included in the Midway Arcade Treasures collection, which is available for Microsoft Windows, Nintendo GameCube, Xbox and PlayStation 2 and was released in 2003. These versions give the player the option to save high scores.Smash TV is also part of the 2012 compilation Midway Arcade Origins.Smash TV was made available for download through Microsoft's Xbox Live Arcade service on the Xbox 360 and was the first version of the game to officially allow two players to play the game online.[24] It was delisted from the service in February 2010[25] after the dissolution of Midway Games.
+
 - Technical profile: hardware used (gpu, memory), original resolution, fps, etc.
 - History of the game: Original creators, date of release, hardware, history of versions, etc. 
 
