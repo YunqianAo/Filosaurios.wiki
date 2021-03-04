@@ -1,1 +1,1 @@
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DPRHSi4hBHSM&psig=AOvVaw0eoCLnekxzg47GIuXGsFRC&ust=1614967189102000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMjK_-Gbl-8CFQAAAAAdAAAAABAD
+https://i.ytimg.com/vi/PRHSi4hBHSM/maxresdefault.jpg
