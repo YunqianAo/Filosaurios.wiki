@@ -23,6 +23,6 @@ The art of Super Smash TV is done with pixels because of the technology of the t
 
 [Effects](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Effects)
 
-## Level art
+# Level art
 
 Analysis of each level art and it’s tileset ready to be used as a png
