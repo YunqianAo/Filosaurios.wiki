@@ -1,5 +1,5 @@
 ![](https://static.wikia.nocookie.net/logopedia/images/e/e1/Super_Smash_T_V_%28World%29.png/revision/latest?cb=20140310140128)
-![](https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Smash_TV.png/250px-Smash_TV.png)
+
 #  Project 1 : Super Smash TV
 ## Filosaurios
 ## Super Smash TV
