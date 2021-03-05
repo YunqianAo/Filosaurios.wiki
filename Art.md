@@ -1,12 +1,9 @@
 # Page Content
 
-* [Game Workflow](https://github.com/YunqianAo/Filosaurios/wiki/UI#game-workflow)
+* [Mood analysis and Concept Art]
    
-   * [Intro](https://github.com/YunqianAo/Filosaurios/wiki/UI#intro)
-   * [Main Menu](https://github.com/YunqianAo/Filosaurios/wiki/UI#main-menu)
-   * [In Game](https://github.com/YunqianAo/Filosaurios/wiki/UI#in-game)
-   * [Sprites](https://github.com/YunqianAo/Filosaurios/wiki/Art#sprites)
-   * [Level / Game Completed](https://github.com/YunqianAo/Filosaurios/wiki/UI#level--game-completed)
+   * [Intro]
+
 
 * [HUD Analysis](https://github.com/YunqianAo/Filosaurios/wiki/UI#hud-analysis)
 
@@ -19,8 +16,6 @@
 
 
 
-
-##Sprites
 
 [Characters](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Characters)
 
