@@ -20,7 +20,7 @@
 
 
 
-#Sprites
+##Sprites
 
 [Characters](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Characters)
 
