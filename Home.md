@@ -25,9 +25,11 @@ Enric Arxer Cortés
 * Art
 * [Luxary-92](https://github.com/Luxary-92)
 
-[Enric Arxer Cortés](https://github.com/Luxary-92)
+Luis Fernández Díaz
 
-[Luis Fernández Díaz](https://github.com/Ludef26)
+* UI & Design
+* [Ludef26](https://github.com/Ludef26)
+
 # Index
 
 [1. General analysis](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis)
