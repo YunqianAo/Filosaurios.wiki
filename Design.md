@@ -9,3 +9,5 @@ subcategories - player character, 'non-player characters' (e.g. 'monsters'), roo
 objects etc.
 - Controls: Describe the user controls and how these relate to user actions
 (keyboard/mouse/gamepad) 
+
+## [Go to the start](https://github.com/YunqianAo/Filosaurios/wiki/Design)
