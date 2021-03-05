@@ -1,9 +1,25 @@
-Art (25%):
-- Mood analysis: analysis of the game art mood (humoristic, sci-fi, …) along with concept art.
-- Sprites: All sprite sheets as png with transparency: characters, items explosions, etc. This
-should include all animations and be ordered correctly.
-- Level art: Analysis of each level art and it’s tileset ready to be used as a png.
-- Only use power of two image resolutions (256x256, 128x64, etc).
+# Page Content
+
+* [Game Workflow](https://github.com/YunqianAo/Filosaurios/wiki/UI#game-workflow)
+   
+   * [Intro](https://github.com/YunqianAo/Filosaurios/wiki/UI#intro)
+   * [Main Menu](https://github.com/YunqianAo/Filosaurios/wiki/UI#main-menu)
+   * [In Game](https://github.com/YunqianAo/Filosaurios/wiki/UI#in-game)
+   * [Game Over](https://github.com/YunqianAo/Filosaurios/wiki/UI#game-over)
+   * [Level / Game Completed](https://github.com/YunqianAo/Filosaurios/wiki/UI#level--game-completed)
+
+* [HUD Analysis](https://github.com/YunqianAo/Filosaurios/wiki/UI#hud-analysis)
+
+
+
+# Game Workflow
+
+## Intro
+
+
+
+
+
 
 [Characters](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Characters)
 
