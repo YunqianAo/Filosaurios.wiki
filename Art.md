@@ -16,13 +16,12 @@ The art of Super Smash TV is done with pixels because of the technology of the t
 
 ## Concept Art
 
-![](https://images.launchbox-app.com/477c0e78-3479-426c-a842-a8d34dcb467c.png)
-
 ![](http://playingwithsuperpower.com/wp-content/uploads/2014/04/Smash-TV-pic-1.png)
 
 ![](http://playingwithsuperpower.com/wp-content/uploads/2014/04/Smash-TV-pic-2.png)
 
 ![](http://playingwithsuperpower.com/wp-content/uploads/2014/04/Smash-TV-pic-3.png)
+
 ## Covers
 These 
 ![](https://images.launchbox-app.com/62737a5d-81e8-4e15-a67c-733a66587e21.png)
