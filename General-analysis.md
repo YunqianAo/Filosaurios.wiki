@@ -15,6 +15,7 @@ Smash TV is Eugene Jarvis' spiritual successor to Robotron: 2084, an early Arcad
 
 **Similar games**
 Total Carnage, a game that maintained the same control style and applied it to a vertical scrolling world, similar to Ikari Warriors or Mercs. There are plenty of references to Smash TV in Total Carnage.
+
 ![](http://3.bp.blogspot.com/-6tzMxjcU1hc/VMl6WbhUvOI/AAAAAAAASoI/tzfm3DdcXFM/s1600/46878_front.jpg)
 ![](https://assets2.rockpapershotgun.com/tc.jpg/BROK/resize/880%3E/format/jpg/quality/80/tc.jpg)
 
