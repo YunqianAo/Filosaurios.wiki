@@ -14,10 +14,13 @@ Yunqian Ao
 
 * Welcome Page & General Analysis
 * [Yunqian Ao](https://github.com/YunqianAo)
-  
-[Yunqian Ao](https://github.com/YunqianAo)
 
-[Sergio Corona Gómez](https://github.com/seregero00)
+Sergio Corona Gómez
+
+* Design & Audio
+* [Sergio Corona Gómez](https://github.com/seregero00)
+
+
 
 [Enric Arxer Cortés](https://github.com/Luxary-92)
 
