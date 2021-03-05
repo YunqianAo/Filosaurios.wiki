@@ -1,4 +1,4 @@
-General analysis (15%):
+
 ![](https://giantbomb1.cbsistatic.com/uploads/scale_small/0/3413/236922-smash_tv.jpg)
 ### _- Genre, similar games, market positioning (achievements, sales, awards)._
 
