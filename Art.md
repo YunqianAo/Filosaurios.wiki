@@ -32,6 +32,10 @@ These are the art from the box of the game. We can see the main characters and s
 
 ![](https://images.launchbox-app.com/2dac5824-f96c-4372-aab8-3e8895543a0a.jpg)
 
+Front cover from the magazine Sega Force
+
+![](https://www.segadriven.com/wp-content/uploads/2020/05/tipsforce02-001.jpg)![](https://www.segadriven.com/wp-content/uploads/2020/05/tipsforce01-001.jpg)
+
 # Sprites
 
 [Characters](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Characters)
