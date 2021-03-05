@@ -5,6 +5,7 @@
    * [Covers](https://github.com/YunqianAo/Filosaurios/wiki/Art#covers)
 
 * [Sprites](https://github.com/YunqianAo/Filosaurios/wiki/Art#sprites)
+* [Level Art](Analysis of each level art and it’s tileset ready to be used as a png)
 
 
 
