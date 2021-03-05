@@ -1,6 +1,6 @@
 # Page Content
 
-* [Game Workflow](https://github.com/YunqianAo/Filosaurios/wiki/UI/_edit#game-workflow)
+* [Game Workflow](https://github.com/YunqianAo/Filosaurios/wiki/UI#game-workflow)
 > * 
 
 
