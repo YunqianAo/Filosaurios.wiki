@@ -15,6 +15,6 @@ Smash TV is part of Arcade Party Pak released for the PlayStation in 1999.It is 
 ## Technical profile: hardware used (gpu, memory), original resolution, fps, etc.
 Smash TV was ported to the Nintendo Entertainment System, Super NES, Game Gear, Master System, and Sega Genesis consoles. Ocean published ports for the ZX Spectrum, Commodore 64, Amstrad CPC, Atari ST, and Amiga
 
-### _- History of the game: Original creators, date of release, hardware, history of versions, etc._ 
+## History of the game: Original creators, date of release, hardware, history of versions, etc.
 Smash TV is a 1990 arcade game created by Eugene Jarvis and Mark Turmell for Williams.[1] It is a dual-stick shooter (one for moving, avoiding enemies and collecting prizes, and the other for firing) in the same vein as 1982's Robotron: 2084 (co-created by Jarvis). The Super NES, Genesis, Master System, and Game Gear versions were titled Super Smash TV.
 
