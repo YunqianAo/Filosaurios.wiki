@@ -10,7 +10,7 @@
 
 # Mood analysis and Concept Art
 
-The art of Super Smash TV is done 
+The art of Super Smash TV is done with pixels because of the technology of the time.
 
 ## Intro
 
