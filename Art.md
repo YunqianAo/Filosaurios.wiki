@@ -38,11 +38,11 @@ Front cover from the magazine Sega Force
 
 # Sprites
 
-[Characters](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Characters)
+To see the Characters sprites, [clic Here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Characters)
 
-[Enemies](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Enemies)
+To see the Enemies sprites, [clic Here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Enemies)
 
-[Effects](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Effects)
+To see the Effects sprites, [clic Here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Effects)
 
 # Level art
 
