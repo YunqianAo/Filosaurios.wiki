@@ -17,7 +17,7 @@ The art of Super Smash TV is done with pixels because of the technology of the t
 
 ## Covers
 
-https://images.launchbox-app.com/477c0e78-3479-426c-a842-a8d34dcb467c.png
+![](https://images.launchbox-app.com/477c0e78-3479-426c-a842-a8d34dcb467c.png)
 
 
 # Sprites
