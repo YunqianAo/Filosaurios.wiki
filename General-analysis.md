@@ -1,10 +1,10 @@
 # Page Content
 
-* [Genre, similar games and market positioning](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#genre-similar-games-and-market-positioning)
+* [Genre, Similar Games And Market Positioning](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#genre-similar-games-and-market-positioning)
 
-* [Technical profile: hardware used (gpu, memory), original resolution, fps, etc.](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#technical-profile-hardware-used-gpu-memory-original-resolution-fps-etc)
+* [Technical profile](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#technical-profile-hardware-used-gpu-memory-original-resolution-fps-etc)
 
-* [History of the game: Original creators, date of release, hardware, history of versions, etc.](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#history-of-the-game-original-creators-date-of-release-hardware-history-of-versions-etc)
+* [History of the game](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#history-of-the-game-original-creators-date-of-release-hardware-history-of-versions-etc)
 
 ## Genre, similar games and market positioning
 
