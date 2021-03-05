@@ -16,6 +16,8 @@ The art of Super Smash TV is done with pixels because of the technology of the t
 
 ## Concept Art
 
+Concept art of the player character
+
 ![](http://playingwithsuperpower.com/wp-content/uploads/2014/04/Smash-TV-pic-1.png)
 
 ![](http://playingwithsuperpower.com/wp-content/uploads/2014/04/Smash-TV-pic-2.png)
