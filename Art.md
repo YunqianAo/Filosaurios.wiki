@@ -4,7 +4,7 @@
    
    * [Covers](https://github.com/YunqianAo/Filosaurios/wiki/Art#covers)
 
-* [Sprites]()
+* [Sprites](https://github.com/YunqianAo/Filosaurios/wiki/Art#sprites)
 
 
 
