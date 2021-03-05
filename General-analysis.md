@@ -1,7 +1,7 @@
 # Page Content
 
 ![](https://giantbomb1.cbsistatic.com/uploads/scale_small/0/3413/236922-smash_tv.jpg)
-## [Genre, similar games and market positioning](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#--genre-similar-games-market-positioning-achievements-sales-awards)
+## Genre, similar games and market positioning
 
 **Genre**
 Smash TV is Eugene Jarvis' spiritual successor to Robotron: 2084, an early Arcade game that is one of the first examples of the twin stick control method. Smash TV retains this same gameplay, using the left joystick to move and the right to shoot, allowing a player to move in one direction while firing in another.
