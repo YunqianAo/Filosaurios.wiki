@@ -44,6 +44,8 @@ To see the Enemies sprites, [clic Here](https://github.com/YunqianAo/Filosaurios
 
 To see the Effects sprites, [clic Here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Effects)
 
+## Sprite riping
+
 # Level art
 
 Analysis of each level art and it’s tileset ready to be used as a png
