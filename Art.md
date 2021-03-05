@@ -10,9 +10,9 @@
 
 # Mood analysis and Concept Art
 
-The art of Super Smash TV is done with pixels because of the technology of the time.
+The art of Super Smash TV is done with pixels because of the technology of the time. The art represents a tv show were there are some sci-fi elements, like tank enemies and giant robots
 
-## Intro
+## Covers
 
 
 # Sprites
