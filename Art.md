@@ -53,4 +53,6 @@ To ripp the sprites we used the Zsnes emulator with vSNES, which has a tool to s
 
 # Level art
 
-The level its composed
+The level its composed of a total of 10 different rooms that are connected, that lead to a boss.
+
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/1.png)
