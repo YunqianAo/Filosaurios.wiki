@@ -10,6 +10,8 @@
 
 * [HUD Analysis](https://github.com/YunqianAo/Filosaurios/wiki/UI#hud-analysis)
 
+* [Spritesheet Of The UI Elements](https://github.com/YunqianAo/Filosaurios/wiki/UI#spritesheet-of-the-ui-elements)
+
 
 
 # Game Workflow
