@@ -53,4 +53,4 @@ To ripp the sprites we used the Zsnes emulator with vSNES, which has a tool to s
 
 # Level art
 
-The 
+The level its composed
