@@ -10,6 +10,11 @@
 ![](https://lh3.googleusercontent.com/proxy/cLSWlfKr52xRkH-Iy1hZrl7gplayO_zicf23p-ktdw7g4-hFyQ0BR8Ya6XhY5ocSJQXiefbjD9JK1spEY2GMQ1N30qJXPHa4G5oOquKu1idQ7wvD7WRGs6T502e20Ma6pZXA)
 
 # Team Members
+Yunqian Ao
+
+* Welcome Page & General Analysis
+* [Yunqian Ao](https://github.com/YunqianAo)
+  
 [Yunqian Ao](https://github.com/YunqianAo)
 
 [Sergio Corona Gómez](https://github.com/seregero00)
