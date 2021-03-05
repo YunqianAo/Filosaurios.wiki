@@ -39,17 +39,18 @@ Front cover from the magazine Sega Force
 
 # Sprites
 
-To see the Characters sprites, [clic Here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Characters)
+To see the Characters sprites, [clic Here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Characters).
 
-To see the Enemies sprites, [clic Here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Enemies)
+To see the Enemies sprites, [clic Here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Enemies).
 
-To see the Effects sprites, [clic Here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Effects)
-
+To see the Effects sprites, [clic Here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Effects).
+.
 ## Sprite ripping
 
-To ripp the sprites we used the Zsnes emulator with vSNES, which has a tool to see background and sprites
+To ripp the sprites we used the Zsnes emulator with vSNES, which has a tool to see background and sprites fom a save state of the Zsnes emulator.
+
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Sin%20t%C3%ADtulo.png)
 
 # Level art
 
-Analysis of each level art and it’s tileset ready to be used as a png
+The 
