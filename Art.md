@@ -47,7 +47,8 @@ To see the Effects sprites, [clic Here](https://github.com/YunqianAo/Filosaurios
 
 ## Sprite ripping
 
-To ripp the sprites we used the Zsnes emulator with vSNES, which has a tool to 
+To ripp the sprites we used the Zsnes emulator with vSNES, which has a tool to see background and sprites
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Sin%20t%C3%ADtulo.png)
 
 # Level art
 
