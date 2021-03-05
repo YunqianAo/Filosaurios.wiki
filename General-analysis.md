@@ -2,7 +2,7 @@
 
 * [Genre, Similar Games And Market Positioning](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#genre-similar-games-and-market-positioning)
 
-* [Technical profile](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#technical-profile-hardware-used-gpu-memory-original-resolution-fps-etc)
+* [Technical profile](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#technical-profile)
 
 * [History of the game](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#history-of-the-game-original-creators-date-of-release-hardware-history-of-versions-etc)
 
