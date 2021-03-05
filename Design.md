@@ -1,4 +1,4 @@
-Design (30%):
+## Design (30%):
 - Narrative structure: Description of the background storyline for the game
 - Analysis of each level: difficulty, items / power-ups / enemies / bosses. Collision layout.
 - Gameplay: Describe the mechanics of how the player actually plays the game. What rules
