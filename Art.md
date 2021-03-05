@@ -6,6 +6,7 @@
    * [Covers](https://github.com/YunqianAo/Filosaurios/wiki/Art#covers)
 
 * [Sprites](https://github.com/YunqianAo/Filosaurios/wiki/Art#sprites)
+   * [Sprite riping]([clic Here])
 * [Level Art](https://github.com/YunqianAo/Filosaurios/wiki/Art#level-art)
 
 
