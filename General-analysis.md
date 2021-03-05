@@ -12,7 +12,7 @@ Total Carnage, a game that maintained the same control style and applied it to a
 **Market positioning** 
 Smash TV is part of Arcade Party Pak released for the PlayStation in 1999.It is included in the Midway Arcade Treasures collection, which is available for Microsoft Windows, Nintendo GameCube, Xbox and PlayStation 2 and was released in 2003. These versions give the player the option to save high scores.Smash TV is also part of the 2012 compilation Midway Arcade Origins.Smash TV was made available for download through Microsoft's Xbox Live Arcade service on the Xbox 360 and was the first version of the game to officially allow two players to play the game online.[24] It was delisted from the service in February 2010[25] after the dissolution of Midway Games.
 
-### _- Technical profile: hardware used (gpu, memory), original resolution, fps, etc._
+## Technical profile: hardware used (gpu, memory), original resolution, fps, etc.
 Smash TV was ported to the Nintendo Entertainment System, Super NES, Game Gear, Master System, and Sega Genesis consoles. Ocean published ports for the ZX Spectrum, Commodore 64, Amstrad CPC, Atari ST, and Amiga
 
 ### _- History of the game: Original creators, date of release, hardware, history of versions, etc._ 
