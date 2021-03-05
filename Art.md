@@ -1,6 +1,6 @@
 # Page Content
 
-* [Mood analysis and Concept Art]
+* [Mood analysis and Concept Art](https://github.com/YunqianAo/Filosaurios/wiki/Art#mood-analysis-and-concept-art)
    
    * [Intro]
 
