@@ -10,19 +10,19 @@
 ![](https://lh3.googleusercontent.com/proxy/cLSWlfKr52xRkH-Iy1hZrl7gplayO_zicf23p-ktdw7g4-hFyQ0BR8Ya6XhY5ocSJQXiefbjD9JK1spEY2GMQ1N30qJXPHa4G5oOquKu1idQ7wvD7WRGs6T502e20Ma6pZXA)
 
 # Team Members
-Yunqian Ao => [Yunqian Ao](https://github.com/YunqianAo)
+Yunqian Ao: [Yunqian Ao](https://github.com/YunqianAo)
 
 * Welcome Page & General Analysis
 
-Sergio Corona Gómez => [Seregero00](https://github.com/seregero00)
+Sergio Corona Gómez: [Seregero00](https://github.com/seregero00)
 
 * Design & Audio
 
-Enric Arxer Cortés => [Luxary-92](https://github.com/Luxary-92)
+Enric Arxer Cortés:  [Luxary-92](https://github.com/Luxary-92)
 
 * Art
 
-Luis Fernández Díaz => [Ludef26](https://github.com/Ludef26)
+Luis Fernández Díaz: [Ludef26](https://github.com/Ludef26)
 
 * UI & Design
 
