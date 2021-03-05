@@ -114,7 +114,7 @@ When we get a power-up, the square where the lives are indicated changes to show
 
 # Spritesheet Of The UI Elements
 
-You can find all the spritesheet [here](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Numbers%20and%20Letters/Numbers_And_Letters.png).
+You can find the spritesheet [here](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Numbers%20and%20Letters/Numbers_And_Letters.png).
 
 
 
