@@ -59,4 +59,4 @@ The level its composed of a total of 10 different rooms that are connected, that
 
 
 
-[Return to page content](https://github.com/YunqianAo/Filosaurios/wiki/Art#page-content)
+[Go to the start](https://github.com/YunqianAo/Filosaurios/wiki/Art)
