@@ -110,6 +110,10 @@ In the case that two players are playing, only when they both run out of lives w
 
 When we get a power-up, the square where the lives are indicated changes to show the active power-up until it is finished.
 
+# Spritesheet Of The UI Elements
+
+You can find all the spritesheet [here](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Numbers%20and%20Letters/Numbers_And_Letters.png).
+
 
 
 
