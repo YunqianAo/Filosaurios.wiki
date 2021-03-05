@@ -108,6 +108,8 @@ Finally, a "GAME OVER" screen will appear and then we will be allowed to choose 
 
 In the case that two players are playing, only when they both run out of lives will appear the "CONTINUE?" screen.
 
+When we get a power-up, the square where the lives are indicated changes to show the active power-up until it is finished.
+
 
 
 
