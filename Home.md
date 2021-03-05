@@ -1,7 +1,7 @@
 #  Filosaurios Project 1 : Super Smash TV
 
 
-![](https://cdn.discordapp.com/attachments/813816743347617828/817440374414508032/4130011ix7L.png)
+![](https://i.postimg.cc/0y2YRQrN/Dinosaurio-pocho.png)
 
 ## Super Smash TV
 
