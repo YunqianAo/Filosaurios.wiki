@@ -24,7 +24,7 @@ The art of Super Smash TV is done with pixels because of the technology of the t
 
 ## Covers
 
-These 
+These are the art from the box of the game. We can see the main characters and some enemies
 
 ![](https://images.launchbox-app.com/62737a5d-81e8-4e15-a67c-733a66587e21.png)
 
