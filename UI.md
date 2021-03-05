@@ -83,7 +83,16 @@ Finally, a "GAME OVER" screen will appear and then we will be allowed to choose 
 
 ![](https://i.postimg.cc/65mdy6G3/Credits-3.png)
 
+# HUD Analysis
 
+![](https://i.postimg.cc/HnL61SFP/HUD-Analysis.png)
+
+* **Orange color**: life points, quantity of times that the player 1 can die.
+* **Green color**: player 1 current points. Those are restarted when you lose all life points.
+* **Red color**: life points, quantity of times that the player 2 can die.
+* **Yellow color**: player 2 current points. Those are restarted when you lose all life points.
+
+In the case that two players are playing, only when they both run out of lives will appear the "CONTINUE?" screen.
 
 
 
