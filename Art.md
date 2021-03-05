@@ -55,6 +55,7 @@ To ripp the sprites we used the Zsnes emulator with vSNES, which has a tool to s
 
 The level its composed of a total of 10 different rooms that are connected, that lead to a boss. When the player clears the first room is presented with the map of the room layer. Sometimes after clearing a room of enemies the player can chose between two different rooms
 
+_Map of all the diferent routes_
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Map_Path.png)
 
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Map_Leters.png)
