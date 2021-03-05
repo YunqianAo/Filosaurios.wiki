@@ -17,7 +17,7 @@ The art of Super Smash TV is done
 a
 ## Intro
 
-#Sprites
+# Sprites
 
 [Characters](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Characters)
 
