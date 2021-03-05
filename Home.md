@@ -9,7 +9,7 @@
 ## Team Members
 [Yunqian Ao](https://github.com/YunqianAo)
 
-[Sergio Corona Gómez](Link perfil)
+[Sergio Corona Gómez]( Link perfil )
 
 [Enric Arxer Cortés](https://github.com/Luxary-92)
 
