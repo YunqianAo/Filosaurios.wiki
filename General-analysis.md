@@ -10,7 +10,6 @@
 
 **Genre**
 Smash TV is Eugene Jarvis' spiritual successor to Robotron: 2084, an early Arcade game that is one of the first examples of the twin stick control method. Smash TV retains this same gameplay, using the left joystick to move and the right to shoot, allowing a player to move in one direction while firing in another.
-
 ![](![](https://giantbomb1.cbsistatic.com/uploads/scale_small/0/3413/236922-smash_tv.jpg))
 **Similar games**
 Total Carnage, a game that maintained the same control style and applied it to a vertical scrolling world, similar to Ikari Warriors or Mercs. There are plenty of references to Smash TV in Total Carnage.
