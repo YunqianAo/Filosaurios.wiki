@@ -4,4 +4,9 @@ Art (25%):
 should include all animations and be ordered correctly.
 - Level art: Analysis of each level art and it’s tileset ready to be used as a png.
 - Only use power of two image resolutions (256x256, 128x64, etc).
+
 [Characters](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Characters)
+
+[Enemies](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Enemies)
+
+[Effects](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Effects)
