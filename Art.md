@@ -6,7 +6,7 @@
    * [Covers](https://github.com/YunqianAo/Filosaurios/wiki/Art#covers)
 
 * [Sprites](https://github.com/YunqianAo/Filosaurios/wiki/Art#sprites)
-   * [Sprite riping]([clic Here])
+   * [Sprite ripping](https://github.com/YunqianAo/Filosaurios/wiki/Art#sprite-riping)
 * [Level Art](https://github.com/YunqianAo/Filosaurios/wiki/Art#level-art)
 
 
@@ -45,7 +45,9 @@ To see the Enemies sprites, [clic Here](https://github.com/YunqianAo/Filosaurios
 
 To see the Effects sprites, [clic Here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Effects)
 
-## Sprite riping
+## Sprite ripping
+
+To ripp the sprites we used the Zsnes emulator with vSNES, which has a tool to 
 
 # Level art
 
