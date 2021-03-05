@@ -11,6 +11,8 @@
 
 # Mood analysis and Concept Art
 
+The art of Super Smash TV is done 
+
 ## Intro
 
 
