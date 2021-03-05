@@ -28,4 +28,4 @@ Smash TV was ported to the Nintendo Entertainment System, Super NES, Game Gear, 
 ## History of the game
 Smash TV is a 1990 arcade game created by Eugene Jarvis and Mark Turmell for Williams.[1] It is a dual-stick shooter (one for moving, avoiding enemies and collecting prizes, and the other for firing) in the same vein as 1982's Robotron: 2084 (co-created by Jarvis). The Super NES, Genesis, Master System, and Game Gear versions were titled Super Smash TV.
 
-[Go to the start](https://github.com/YunqianAo/Filosaurios/wiki/Art)
+[Go to the start](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis)
