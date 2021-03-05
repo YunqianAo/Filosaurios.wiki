@@ -18,7 +18,7 @@ Yunqian Ao
 Sergio Corona Gómez
 
 * Design & Audio
-* [Seregero00]([Sergio Corona Gómez](https://github.com/seregero00))
+* [Seregero00](https://github.com/seregero00)
 
 Enric Arxer Cortés
 
