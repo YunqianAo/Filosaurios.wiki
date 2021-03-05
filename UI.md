@@ -5,7 +5,7 @@
    * [Main Menu](https://github.com/YunqianAo/Filosaurios/wiki/UI#main-menu)
    * [In Game](https://github.com/YunqianAo/Filosaurios/wiki/UI#in-game)
    * [Game Over](https://github.com/YunqianAo/Filosaurios/wiki/UI#game-over)
-   * 
+   * [Level / Game Completed](https://github.com/YunqianAo/Filosaurios/wiki/UI#level--game-completed)
 
 
 
