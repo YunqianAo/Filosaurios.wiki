@@ -13,7 +13,7 @@
 
 [Enric Arxer Cortés](https://github.com/Luxary-92)
 
-[Luis Fernández Díaz](Link perfil)
+[Luis Fernández Díaz](https://github.com/Ludef26)
 ## Index
 
 [1. General analysis](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis)
