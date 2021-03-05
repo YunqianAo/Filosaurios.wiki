@@ -2,7 +2,7 @@
 
 * [Genre, similar games and market positioning](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#genre-similar-games-and-market-positioning)
 
-*[Technical profile: hardware used (gpu, memory), original resolution, fps, etc.](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#technical-profile-hardware-used-gpu-memory-original-resolution-fps-etc)
+* [Technical profile: hardware used (gpu, memory), original resolution, fps, etc.](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#technical-profile-hardware-used-gpu-memory-original-resolution-fps-etc)
 
 ![](https://giantbomb1.cbsistatic.com/uploads/scale_small/0/3413/236922-smash_tv.jpg)
 ## Genre, similar games and market positioning
