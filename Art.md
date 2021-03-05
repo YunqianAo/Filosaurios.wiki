@@ -14,14 +14,10 @@ The art of Super Smash TV is done
 
 ## Intro
 
-a
-## Intro
 
 # Sprites
 
 [Characters](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Characters)
-
-## Intro
 
 [Enemies](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Enemies)
 
