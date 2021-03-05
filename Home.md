@@ -23,7 +23,7 @@ Sergio Corona Gómez
 Enric Arxer Cortés
 
 * Art
-* [Luxary-92](https://github.com/Luxary-92))
+* [Luxary-92](https://github.com/Luxary-92)
 
 [Enric Arxer Cortés](https://github.com/Luxary-92)
 
