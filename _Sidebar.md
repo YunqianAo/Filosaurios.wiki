@@ -9,5 +9,3 @@
 [4. Audio](https://github.com/YunqianAo/Filosaurios/wiki/Audio)
 
 [5. Art](https://github.com/YunqianAo/Filosaurios/wiki/Art)
-
-![](https://i.postimg.cc/0y2YRQrN/Dinosaurio-pocho.png)
