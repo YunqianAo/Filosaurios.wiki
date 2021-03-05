@@ -1,5 +1,7 @@
 # Page Content
 
+* [Genre, similar games and market positioning](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#genre-similar-games-and-market-positioning)
+
 ![](https://giantbomb1.cbsistatic.com/uploads/scale_small/0/3413/236922-smash_tv.jpg)
 ## Genre, similar games and market positioning
 
