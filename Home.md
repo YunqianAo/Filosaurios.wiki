@@ -14,20 +14,18 @@ Yunqian Ao => [Yunqian Ao](https://github.com/YunqianAo)
 
 * Welcome Page & General Analysis
 
-Sergio Corona Gómez
+Sergio Corona Gómez => [Seregero00](https://github.com/seregero00)
 
 * Design & Audio
-* [Seregero00](https://github.com/seregero00)
 
-Enric Arxer Cortés
+Enric Arxer Cortés => [Luxary-92](https://github.com/Luxary-92)
 
 * Art
-* [Luxary-92](https://github.com/Luxary-92)
 
-Luis Fernández Díaz
+Luis Fernández Díaz => [Ludef26](https://github.com/Ludef26)
 
 * UI & Design
-* [Ludef26](https://github.com/Ludef26)
+
 
 # Index
 
