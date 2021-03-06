@@ -42,6 +42,13 @@ Just after this image, the player can read the story of the game and put himself
 
 ![](https://i.postimg.cc/6qWwCNgb/intro-6.png)
 
+
+## Spritesheet Of The Intro
+
+You can find the spritesheet [here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Intro).
+
+
+
 ## Main Menu
 
 If we advance to another screen, the main menu finally shows up. The player has three options: "ONE PLAYER", "TWO PLAYERS" and "SKILL". The first two refer to the number of players who are going to play and the last option is about the difficulty we want to play: "EASY", "NORMAL" or "HARD".
