@@ -29,7 +29,7 @@ Sprites | Name | Points | Description
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/5.png" width="64" height="64" />| Green Gift | Unknown |  Gives points
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/6.png" width="64" height="64" />|  Red Gift | Unknown |  Gives points
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/7.png" width="64" height="64" />|  Yellow Gift| Unknown |  Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a1.png" width="64" height="64" />| Orbitting Orb | None |  An orb apears Rotating the player and shots on teh direcion the payer is shoting.Disapers when the player is hit 
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a1.png" width="64" height="64" />| Orbitting Orb | None |  An orb apears Rotating the player and shots on teh direcion the payer is shoting. Disapers when the player is hit 
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a2.png" width="64" height="64" />| Ball Laucher  | None |  Changes de player weapon to one that fires explosive beach ball on an arc. Has a limited shots
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a3.png" width="64" height="64" />|  Invincibility Field | None | Gives the player a green circle around them that explodes ever everything at contact. Lasts (X) seconds
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a4.png" width="64" height="64" />|  Key | None |  Unknown
