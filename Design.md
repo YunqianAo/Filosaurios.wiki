@@ -54,10 +54,6 @@ Sprites | Name | Points | Description
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/bos_1.png" width="128" height="180" />|  Final Boss (without head) | Unknown | Only moves doesn't shoot
 <img src="https://im.ezgif.com/tmp/ezgif-1-79ab902d1db6.gif" width="64" height="64" />| Unknown (Killer Roomba) | None | Moves towards the player and hits on impact. Shows up if the player doesn't move to the next room in **(Unknown)** seconds.
 <img src="https://im2.ezgif.com/tmp/ezgif-2-2e6fa2390b82.gif" width="64" height="64" />| Mine | None | Explotes in contact with the Player  
-# Gameplay
-![](https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Smash_TV.png/250px-Smash_TV.png)
-![](https://cdn.mos.cms.futurecdn.net/b25066c138959c0160a1b3638f9f0b49-1200-80.jpg)
-The player enters the room from one of the entrances. There are four entrances in this room. Afterwards, enemies randomly appear from these entrances. The player will use shooting weapons to kill the enemies. The number of enemies increases with the number of rooms. Obstacles and gifts randomly appear in the room, which can be used to upgrade levels and change weapons. Player experience can be obtained by killing enemies. Each room will have a special enemy, which will be stronger than ordinary enemies, and the boss room will only have a boss.
 
 # Controls
 
