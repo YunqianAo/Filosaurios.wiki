@@ -22,24 +22,25 @@ The game takes several ideas from the movie "The Running Man": a cyber-punk dyst
 
 Sprites | Name | Points | Description
 --------------------- | ------------- | ------------- | ------------
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/z1.png" width="64" height="64" />  |  Gold | ghjkghjkghk | Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/2.png" width="64" height="64" />|  Silver |  | Gives points 
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/3.png" width="64" height="64" />|  Silver+Gold|  |  Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/4.png" width="64" height="64" />|  Money |  |  Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/5.png" width="64" height="64" />| Green Gift |  |  Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/6.png" width="64" height="64" />|  Red Gift |  |  Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/7.png" width="64" height="64" />|  Yellow Gift|  |  Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a1.png" width="64" height="64" />| Rotating Ball | None |  A Ball apears Rotating the player and shots on teh direcion the payer is shoting
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a2.png" width="64" height="64" />| Ball Loucher  | None |  
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a3.png" width="64" height="64" />|  Gold | None |  
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a4.png" width="64" height="64" />|  Gold | None |  
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a5.png" width="64" height="64" />|  Gold | None |  
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a6.png" width="64" height="64" />|  Gold | None |  Gives the player a green circle around them that explodes ever everything at contact. Lasts (X) seconds
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/z1.png" width="64" height="64" />|  Gold | Unknown | Gives points
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/2.png" width="64" height="64" />|  Silver | Unknown | Gives points 
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/3.png" width="64" height="64" />|  Silver+Gold| Unknown |  Gives points
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/4.png" width="64" height="64" />|  Money | Unknown |  Gives points
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/5.png" width="64" height="64" />| Green Gift | Unknown |  Gives points
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/6.png" width="64" height="64" />|  Red Gift | Unknown |  Gives points
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/7.png" width="64" height="64" />|  Yellow Gift| Unknown |  Gives points
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a1.png" width="64" height="64" />| Orbitting Orb | None |  An orb apears Rotating the player and shots on teh direcion the payer is shoting.Disapers when the player is hit 
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a2.png" width="64" height="64" />| Ball Laucher  | None |  Changes de player wepon to a laucher that shots explosive beach ball on an arc. Has a limited shots
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a3.png" width="64" height="64" />|  Invincibility Field | None | Gives the player a green circle around them that explodes ever everything at contact. Lasts (X) seconds
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a4.png" width="64" height="64" />|  Key | None |  Unknown
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a5.png" width="64" height="64" />|  Smart Bomb | None |  Kills every enemy in the screen
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a6.png" width="64" height="64" />|  Speed Bosst | None |  Bosst the speed of the player
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a7.png" width="64" height="64" />|  Gold | None |  
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a8.png" width="64" height="64" />|  Gold | None |  
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a9.png" width="64" height="64" />|  Gold | None |  
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a10.png" width="64" height="64" />|  Gold | None |  
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a11.png" width="64" height="64" />|  Gold | None |  
+
 
 ## Enemies
 Sprites | Name | Points | Description
