@@ -42,8 +42,8 @@ Sprites | Name | Points | Description
 ![]()|  Unknown (Bomberman) | 2350 |  Gives points
 ![]()|  Unknown (Turret) | 5500 |  Gives points
 ![]()| Unknown (Tank) | 500 |  Gives points
-![]()|  Red Gift |  |  Gives points
-![]()|  Yellow Gift|  |  Gives points
+![]()|  Final Boss |  |  Gives points
+![]()|  Final Boss (without head) |  |  Gives points
 ![]()| Rotating Ball |  |  
 ![]()|   |  |  
 ![]()|  Gold |  |  
