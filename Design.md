@@ -30,7 +30,7 @@ Sprites | Name | Points | Description
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/5.png)| Green Gift |  |  Gives points
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/6.png)|  Red Gift |  |  Gives points
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/7.png)|  Yellow Gift|  |  Gives points
-![]()| Rotating Ball |  |  
+![](https://im2.ezgif.com/tmp/ezgif-2-672c369cb3f9.gif)| Rotating Ball |  |  
 ![]()| Ball Loucher  |  |  
 ![]()|  Gold |  |  
 ![]()|  Gold |  |  
