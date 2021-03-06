@@ -4,6 +4,7 @@
    
    * [Genre](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#genre)
    * [Similar Games](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#similar-games)
+   * [Market Positioning](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#market-positioning)
 
 * [Technical profile](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#technical-profile)
 
