@@ -45,7 +45,7 @@ Sprites | Name | Points | Description
 ![]()|  Final Boss | ? |  Gives points
 ![]()|  Final Boss (without head) | ? |  Gives points
 ![]()| Unknown (Killer Roomba) | None | 
-![]()| Mine | None |  
+<img src="https://im2.ezgif.com/tmp/ezgif-2-2e6fa2390b82.gif" width="64" height="64" />| Mine | None |  
 
 # Gameplay
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Smash_TV.png/250px-Smash_TV.png)
