@@ -111,7 +111,7 @@ Finally, a "GAME OVER" screen will appear and then we will be allowed to choose 
 * **Red color**: life points, quantity of times that the player 2 can die.
 * **Yellow color**: player 2 current points. Those are restarted when you lose all life points.
 
-In the case that two players are playing, only when they both run out of lives will appear the "CONTINUE?" screen.
+In the case that two players are playing, there will be two different "CONTINUE?" for each one, but credits will be the same for both. 
 
 When we get a power-up, the square where the lives are indicated changes to show the active power-up until it is finished.
 
