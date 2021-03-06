@@ -37,11 +37,11 @@ Sprites | Name | Points | Description
 ## Enemies
 Sprites | Name | Points | Description
 --------------------- | ------------- | ------------- | ------------
-|  Gold | ghjkghjkghk | Gives points
-![]()|  Silver |  | Gives points 
-![]()|  Silver+Gold|  |  Gives points
-![]()|  Money |  |  Gives points
-![]()| Green Gift |  |  Gives points
+|  Gold | Unknown (Green Enemy) | 500 | Gives points
+![]()|  Unknown (Pink Enemy) | 500 | Gives points 
+![]()|  Unknown (Bomberman) | 2350 |  Gives points
+![]()|  Unknown (Turret) | 5500 |  Gives points
+![]()| Unknown (Tank) | 500 |  Gives points
 ![]()|  Red Gift |  |  Gives points
 ![]()|  Yellow Gift|  |  Gives points
 ![]()| Rotating Ball |  |  
