@@ -79,7 +79,7 @@ _Map of all the diferent routes_
 [Room tipe $](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_$)**: Orange and blue room with yellow moving lights**
 
 [Room tipe D](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Map/Map_Boss.png)**: Grey room with tree doors and a broken wall where de boss apears**
-
+[Transiscion between maps](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_Transition)
 
 
 
