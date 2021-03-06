@@ -22,15 +22,16 @@ The game takes several ideas from the movie "The Running Man": a cyber-punk dyst
 
 Sprites | Name | Points | Description
 --------------------- | ------------- | ------------- | ------------
-![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Goold.png)|  Gold | ghjkghjkghk | Gives points
-![]()|  Silver |  | Gives points 
-![]()|  Silver+Gold|  |  Gives points
-![]()|  Money |  |  Gives points
-![]()| Green Gift |  |  Gives points
-![]()|  Red Gift |  |  Gives points
-![]()|  Yellow Gift|  |  Gives points
+--------------------- | ------------- | ------------- | ------------
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/1.png)|  Gold | ghjkghjkghk | Gives points
+![](hhttps://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/2.png)|  Silver |  | Gives points 
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/3.png)|  Silver+Gold|  |  Gives points
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/4.png)|  Money |  |  Gives points
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/5.png)| Green Gift |  |  Gives points
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/6.png)|  Red Gift |  |  Gives points
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/7.png)|  Yellow Gift|  |  Gives points
 ![]()| Rotating Ball |  |  
-![]()|   |  |  
+![]()| Ball Loucher  |  |  
 ![]()|  Gold |  |  
 ![]()|  Gold |  |  
 
