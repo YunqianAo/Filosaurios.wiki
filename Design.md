@@ -22,7 +22,7 @@ The game takes several ideas from the movie "The Running Man": a cyber-punk dyst
 
 Sprites | Name | Points | Description
 --------------------- | ------------- | ------------- | ------------
-  ghjkkjghk  |  Gold | ghjkghjkghk |  dadasdasdas
+  ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Goold.png)  |  Gold | ghjkghjkghk |  dadasdasdas
  hgjdjdj |  Silver |  |  
 hgjdjdj |  Silver+Gold|  |  
 hgjdjdj |  Money |  |  
