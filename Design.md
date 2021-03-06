@@ -49,12 +49,11 @@ Sprites | Name | Points | Description
 <img src="" width="64" height="64" />|  Unknown (Pink Enemy) | 500 | Like the green enemy but walks faster
 <img src="" width="64" height="64" />|  Unknown (Bomberman) | 2350 | Moves in a square on the arena. If not killed explotes in **(Unknown)** seconds and fires 8 angled projectiles
 <img src="" width="64" height="64" />|  Unknown (Turret) | 5500 | Stationary enemy that shots bursts of 3 consecutive projectiles. Has a 180º angle
-<img src="" width="64" height="64" />| Unknown (Tank) | 500 |  Gives points
+<img src="" width="64" height="64" />| Unknown (Tank) | 500 | Moving enemy that shots bursts of 3 consecutive projectiles. Has a 360º angle
 <img src="" width="64" height="64" />|  Final Boss | Unknown |  Gives points
-<img src="" width="64" height="64" />|  Final Boss (without head) | Unknown | Only moves doesn't shoot
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/bos_1.png" width="64" height="90" />|  Final Boss (without head) | Unknown | Only moves doesn't shoot
 <img src="https://im.ezgif.com/tmp/ezgif-1-79ab902d1db6.gif" width="64" height="64" />| Unknown (Killer Roomba) | None | Moves towards the player and hits on impact. Shows up if the player doesn't move to the next room in **(Unknown)** seconds.
 <img src="https://im2.ezgif.com/tmp/ezgif-2-2e6fa2390b82.gif" width="64" height="64" />| Mine | None | Explotes in contact with the Player  
-
 # Gameplay
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Smash_TV.png/250px-Smash_TV.png)
 ![](https://cdn.mos.cms.futurecdn.net/b25066c138959c0160a1b3638f9f0b49-1200-80.jpg)
