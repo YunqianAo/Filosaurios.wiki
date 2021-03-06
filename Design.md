@@ -34,6 +34,21 @@ Sprites | Name | Points | Description
 ![]()|  Gold |  |  
 ![]()|  Gold |  |  
 
+## Enemies
+Sprites | Name | Points | Description
+--------------------- | ------------- | ------------- | ------------
+|  Gold | ghjkghjkghk | Gives points
+![]()|  Silver |  | Gives points 
+![]()|  Silver+Gold|  |  Gives points
+![]()|  Money |  |  Gives points
+![]()| Green Gift |  |  Gives points
+![]()|  Red Gift |  |  Gives points
+![]()|  Yellow Gift|  |  Gives points
+![]()| Rotating Ball |  |  
+![]()|   |  |  
+![]()|  Gold |  |  
+![]()|  Gold |  |  
+
 # Gameplay
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Smash_TV.png/250px-Smash_TV.png)
 ![](https://cdn.mos.cms.futurecdn.net/b25066c138959c0160a1b3638f9f0b49-1200-80.jpg)
