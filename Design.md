@@ -6,7 +6,7 @@
 
 * [Gameplay](https://github.com/YunqianAo/Filosaurios/wiki/Design#gameplay)
 
-* 
+* [Controls](https://github.com/YunqianAo/Filosaurios/wiki/Design#controls)
 ***
 
 
