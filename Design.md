@@ -4,9 +4,9 @@
 
 * [Analysis Of Each Level](https://github.com/YunqianAo/Filosaurios/wiki/Design#analysis-of-each-level)
 
+* [Gameplay](https://github.com/YunqianAo/Filosaurios/wiki/Design#gameplay)
+
 * 
-
-
 ***
 
 
