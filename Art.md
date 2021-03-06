@@ -66,17 +66,20 @@ _Map of all the diferent routes_
 
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Map_Leters_1.png)
 
- [Room tipe S](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Studio)
 
- [Room tipe A](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Map/Map_A.png)
 
- [Room tipe B](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Map/Map_B.png)
+[Room tipe S](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_S):  Inicial room, its a TV show set.
 
- [Room tipe C](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Map/Map_C.png)
 
- [Room tipe $](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Map/Map_%24.png)
+[Room tipe A](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_A): Grey room with four
 
- [Room tipe D](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Map/Map_Boss.png)
+[Room tipe B](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_B): 
+
+[Room tipe C](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_C): 
+
+[Room tipe $](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_$): 
+
+[Room tipe D](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Map/Map_Boss.png): 
 
 
 
