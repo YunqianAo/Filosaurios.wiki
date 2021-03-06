@@ -1,6 +1,6 @@
 # Page Content
 
-   * 
+   * [Narrative Structure](https://github.com/YunqianAo/Filosaurios/wiki/Design#narrative-structure)
 
 
 # Narrative Structure
