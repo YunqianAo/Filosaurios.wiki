@@ -1,7 +1,10 @@
 # Page Content
 
 * [Narrative Structure](https://github.com/YunqianAo/Filosaurios/wiki/Design#narrative-structure)
+
 * [Analysis Of Each Level](https://github.com/YunqianAo/Filosaurios/wiki/Design#analysis-of-each-level)
+
+* 
 
 
 ***
