@@ -24,7 +24,7 @@ Sprites | Name | Points | Description
 --------------------- | ------------- | ------------- | ------------
 --------------------- | ------------- | ------------- | ------------
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/1.png)|  Gold | ghjkghjkghk | Gives points
-![](hhttps://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/2.png)|  Silver |  | Gives points 
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/2.png)|  Silver |  | Gives points 
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/3.png)|  Silver+Gold|  |  Gives points
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/4.png)|  Money |  |  Gives points
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/5.png)| Green Gift |  |  Gives points
