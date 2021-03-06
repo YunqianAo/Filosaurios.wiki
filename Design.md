@@ -24,17 +24,14 @@ Sprites | Name | Points | Description
 --------------------- | ------------- | ------------- | ------------
 --------------------- | ------------- | ------------- | ------------
 --------------------- | ------------- | ------------- | ------------
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/1.png" width="32" height="32" />|  Gold | ghjkghjkghk | Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/2.png" width="32" height="32" />|  Silver |  | Gives points 
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/3.png" width="32" height="32" />|  Silver+Gold|  |  Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/4.png" width="32" height="32" />|  Money |  |  Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/5.png" width="32" height="32" />| Green Gift |  |  Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/6.png" width="32" height="32" />|  Red Gift |  |  Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/7.png" width="32" height="32" />|  Yellow Gift|  |  Gives points
-![]()| Rotating Ball |  |  
-![]()| Ball Loucher  |  |  
-![]()|  Gold |  |  
-![]()|  Gold |  |  
+--------------------- | ------------- | ------------- | ------------
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/1.png" width="64" height="64" />|  Gold | ghjkghjkghk | Gives points
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/2.png" width="64" height="64" />|  Silver |  | Gives points 
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/3.png" width="64" height="64" />|  Silver+Gold|  |  Gives points
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/4.png" width="64" height="64" />|  Money |  |  Gives points
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/5.png" width="64" height="64" />| Green Gift |  |  Gives points
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/6.png" width="64" height="64" />|  Red Gift |  |  Gives points
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/7.png" width="64" height="64" />|  Yellow Gift|  |  Gives points
 ![]()| Rotating Ball |  |  
 ![]()| Ball Loucher  |  |  
 ![]()|  Gold |  |  
