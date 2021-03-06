@@ -44,7 +44,8 @@ Sprites | Name | Points | Description
 ![]()| Unknown (Tank) | 500 |  Gives points
 ![]()|  Final Boss | ? |  Gives points
 ![]()|  Final Boss (without head) | ? |  Gives points
-![]()| Unknown (Killer Roomba) | None |  
+![]()| Unknown (Killer Roomba) | None | 
+![]()| Mine | None |  
 
 # Gameplay
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Smash_TV.png/250px-Smash_TV.png)
