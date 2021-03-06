@@ -10,5 +10,7 @@
 
 [5. Art](https://github.com/YunqianAo/Filosaurios/wiki/Art)
 
+[6. External Links]
+
 ![](https://i.postimg.cc/0y2YRQrN/Dinosaurio-pocho.png)
 
