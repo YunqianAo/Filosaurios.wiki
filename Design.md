@@ -29,10 +29,10 @@ Sprites | Name | Points | Description
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/5.png" width="64" height="64" />| Green Gift |  |  Gives points
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/6.png" width="64" height="64" />|  Red Gift |  |  Gives points
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/7.png" width="64" height="64" />|  Yellow Gift|  |  Gives points
-![]()| Rotating Ball |  |  
-![]()| Ball Loucher  |  |  
-![]()|  Gold |  |  
-![]()|  Gold |  | Explotes in contact with the Player 
+<img src="" width="64" height="64" />| Rotating Ball | None |  
+<img src="" width="64" height="64" />| Ball Loucher  | None |  
+<img src="" width="64" height="64" />|  Gold | None |  
+<img src="" width="64" height="64" />|  Gold | None |  
 
 ## Enemies
 Sprites | Name | Points | Description
@@ -45,7 +45,7 @@ Sprites | Name | Points | Description
 ![]()|  Final Boss | ? |  Gives points
 ![]()|  Final Boss (without head) | ? |  Gives points
 ![]()| Unknown (Killer Roomba) | None | 
-<img src="https://im2.ezgif.com/tmp/ezgif-2-2e6fa2390b82.gif" width="64" height="64" />| Mine | None |  
+<img src="https://im2.ezgif.com/tmp/ezgif-2-2e6fa2390b82.gif" width="64" height="64" />| Mine | None | Explotes in contact with the Player  
 
 # Gameplay
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Smash_TV.png/250px-Smash_TV.png)
