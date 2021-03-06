@@ -64,7 +64,7 @@ _Map of all the diferent routes_
 
 _Map of de diferent tipes of room_
 
-![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Map_Leters.png)
+![]()
 
 Room [S](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Studio)
 
