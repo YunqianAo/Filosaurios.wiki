@@ -4,7 +4,7 @@
    
    * [Intro](https://github.com/YunqianAo/Filosaurios/wiki/UI#intro)
 https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Intro
-  * [Intro](https://github.com/YunqianAo/Filosaurios/wiki/UI#intro)
+  * [spritesheet-of-the-intro](https://github.com/YunqianAo/Filosaurios/wiki/UI#spritesheet-of-the-intro)
 
    * [Main Menu](https://github.com/YunqianAo/Filosaurios/wiki/UI#main-menu)
    * [In Game](https://github.com/YunqianAo/Filosaurios/wiki/UI#in-game)
