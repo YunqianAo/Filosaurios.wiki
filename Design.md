@@ -22,18 +22,17 @@ The game takes several ideas from the movie "The Running Man": a cyber-punk dyst
 
 Sprites | Name | Points | Description
 --------------------- | ------------- | ------------- | ------------
-  ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Goold.png)  |  Gold | ghjkghjkghk |  dadasdasdas
- hgjdjdj |  Silver |  |  
-hgjdjdj |  Silver+Gold|  |  
-hgjdjdj |  Money |  |  
-hgjdjdj | Green Gift |  |  
-hgjdjdj |  Red Gift |  |  
-hgjdjdj |  Yellow Gift|  |  
-hgjdjdj | Rotating Ball |  |  
-hgjdjdj |   |  |  
-hgjdjdj |  Gold |  |  
-hgjdjdj |  Gold |  |  
-
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Goold.png)|  Gold | ghjkghjkghk | Gives points
+![]()|  Silver |  | Gives points 
+![]()|  Silver+Gold|  |  Gives points
+![]()|  Money |  |  Gives points
+![]()| Green Gift |  |  Gives points
+![]()|  Red Gift |  |  Gives points
+![]()|  Yellow Gift|  |  Gives points
+![]()| Rotating Ball |  |  
+![]()|   |  |  
+![]()|  Gold |  |  
+![]()|  Gold |  |  
 
 # Gameplay
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Smash_TV.png/250px-Smash_TV.png)
