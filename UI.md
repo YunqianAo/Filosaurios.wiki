@@ -3,9 +3,7 @@
 * [Game Workflow](https://github.com/YunqianAo/Filosaurios/wiki/UI#game-workflow)
    
    * [Intro](https://github.com/YunqianAo/Filosaurios/wiki/UI#intro)
-https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Intro
-  * [spritesheet-of-the-intro](https://github.com/YunqianAo/Filosaurios/wiki/UI#spritesheet-of-the-intro)
-
+   * [Spritesheet Of Intro](https://github.com/YunqianAo/Filosaurios/wiki/UI#spritesheet-of-the-intro)
    * [Main Menu](https://github.com/YunqianAo/Filosaurios/wiki/UI#main-menu)
    * [In Game](https://github.com/YunqianAo/Filosaurios/wiki/UI#in-game)
    * [Game Over](https://github.com/YunqianAo/Filosaurios/wiki/UI#game-over)
@@ -46,7 +44,7 @@ Just after this image, the player can read the story of the game and put himself
 ![](https://i.postimg.cc/6qWwCNgb/intro-6.png)
 
 
-## Spritesheet Of The Intro
+## Spritesheet Of Intro
 
 You can find the spritesheet [here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Intro).
 
