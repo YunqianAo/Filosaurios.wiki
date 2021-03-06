@@ -64,6 +64,8 @@ _Map of all the diferent routes_
 
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Map_Leters.png)
 
+Room [S](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Studio)
+
 
 
 ## [Go to the start](https://github.com/YunqianAo/Filosaurios/wiki/Art)
