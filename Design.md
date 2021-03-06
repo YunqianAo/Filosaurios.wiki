@@ -30,16 +30,16 @@ Sprites | Name | Points | Description
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/6.png" width="64" height="64" />|  Red Gift | Unknown |  Gives points
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/7.png" width="64" height="64" />|  Yellow Gift| Unknown |  Gives points
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a1.png" width="64" height="64" />| Orbitting Orb | None |  An orb apears Rotating the player and shots on teh direcion the payer is shoting.Disapers when the player is hit 
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a2.png" width="64" height="64" />| Ball Laucher  | None |  Changes de player wepon to a laucher that shots explosive beach ball on an arc. Has a limited shots
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a2.png" width="64" height="64" />| Ball Laucher  | None |  Changes de player weapon to one that fires explosive beach ball on an arc. Has a limited shots
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a3.png" width="64" height="64" />|  Invincibility Field | None | Gives the player a green circle around them that explodes ever everything at contact. Lasts (X) seconds
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a4.png" width="64" height="64" />|  Key | None |  Unknown
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a5.png" width="64" height="64" />|  Smart Bomb | None |  Kills every enemy in the screen
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a6.png" width="64" height="64" />|  Speed Bosst | None |  Bosst the speed of the player
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a7.png" width="64" height="64" />|  Gold | None |  
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a8.png" width="64" height="64" />|  Gold | None |  
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a9.png" width="64" height="64" />|  Gold | None |  
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a10.png" width="64" height="64" />|  Gold | None |  
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a11.png" width="64" height="64" />|  Gold | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a7.png" width="64" height="64" />|  Shotgun | None |  Changes de player weapon to one that fires 3 projectiles on angle. Has a limited shots
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a8.png" width="64" height="64" />|  Orbitting Blades | None |  Surrounds the player with 5 Orbitting Blades that kill everything at contact. They disapear individually with a few impacts
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a9.png" width="64" height="64" />|  Granade laucher | None |  Changes de player weapon to one that fires granades ona an angle with limited range. Has a limited shots
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a10.png" width="64" height="64" />|  Rocket laucher | None |  Changes de player weapon to one that fires rockets. Has a limited shots
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a11.png" width="64" height="64" />|  Live UP | None | Gives a live to the player 
 
 
 ## Enemies
