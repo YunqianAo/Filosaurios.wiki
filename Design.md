@@ -29,10 +29,17 @@ Sprites | Name | Points | Description
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/5.png" width="64" height="64" />| Green Gift |  |  Gives points
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/6.png" width="64" height="64" />|  Red Gift |  |  Gives points
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/7.png" width="64" height="64" />|  Yellow Gift|  |  Gives points
-<img src="" width="64" height="64" />| Rotating Ball | None |  
-<img src="" width="64" height="64" />| Ball Loucher  | None |  
-<img src="" width="64" height="64" />|  Gold | None |  
-<img src="" width="64" height="64" />|  Gold | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a1.png" width="64" height="64" />| Rotating Ball | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a2.png" width="64" height="64" />| Ball Loucher  | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a3.png" width="64" height="64" />|  Gold | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a4.png" width="64" height="64" />|  Gold | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a5.png" width="64" height="64" />|  Gold | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a6.png" width="64" height="64" />|  Gold | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a7.png" width="64" height="64" />|  Gold | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a8.png" width="64" height="64" />|  Gold | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a9.png" width="64" height="64" />|  Gold | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a10.png" width="64" height="64" />|  Gold | None |  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a11.png" width="64" height="64" />|  Gold | None |  
 
 ## Enemies
 Sprites | Name | Points | Description
