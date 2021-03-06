@@ -12,6 +12,9 @@
 
 * [Spritesheet Of The UI Elements](https://github.com/YunqianAo/Filosaurios/wiki/UI#spritesheet-of-the-ui-elements)
 
+***
+
+
 You can find all the UI screenshots [here](https://github.com/YunqianAo/Filosaurios/tree/main/Screenshots).
 
 # Game Workflow
