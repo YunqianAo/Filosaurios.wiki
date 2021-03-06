@@ -10,6 +10,9 @@
 
 * [History of the game](https://github.com/YunqianAo/Filosaurios/wiki/General-analysis#history-of-the-game)
 
+***
+
+
 # Genre, Similar Games And Market Positioning
 
 ## Genre
