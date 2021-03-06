@@ -42,12 +42,9 @@ Sprites | Name | Points | Description
 ![]()|  Unknown (Bomberman) | 2350 |  Gives points
 ![]()|  Unknown (Turret) | 5500 |  Gives points
 ![]()| Unknown (Tank) | 500 |  Gives points
-![]()|  Final Boss |  |  Gives points
-![]()|  Final Boss (without head) |  |  Gives points
+![]()|  Final Boss | ? |  Gives points
+![]()|  Final Boss (without head) | ? |  Gives points
 ![]()| Rotating Ball |  |  
-![]()|   |  |  
-![]()|  Gold |  |  
-![]()|  Gold |  |  
 
 # Gameplay
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/5/5f/Smash_TV.png/250px-Smash_TV.png)
