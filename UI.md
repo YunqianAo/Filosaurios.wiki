@@ -16,6 +16,7 @@
 
 # Game Workflow
 
+You can find all the UI screenshots [here](https://github.com/YunqianAo/Filosaurios/tree/main/Screenshots).
 ## Intro
 
 
