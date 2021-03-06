@@ -22,7 +22,9 @@ The game takes several ideas from the movie "The Running Man": a cyber-punk dyst
 
 Sprites | Name | Points | Description
 --------------------- | ------------- | ------------- | ------------
-  ghjkkjghk  |  gkghjk | ghjkghjkghk |  dadasdasdas
+  ghjkkjghk  |  Gold | ghjkghjkghk |  dadasdasdas
+  |  Gold | ghjkghjkghk |  dadasdasdas
+
  
 # Gameplay
 
