@@ -24,4 +24,6 @@ The game takes several ideas from the movie "The Running Man": a cyber-punk dyst
 # Controls
 
 
+![](https://i.postimg.cc/wM6Vk70Y/snes-manda.png)
+
 ## [Go to the start](https://github.com/YunqianAo/Filosaurios/wiki/Design)
