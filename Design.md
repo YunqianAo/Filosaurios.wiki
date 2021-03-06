@@ -32,7 +32,7 @@ Sprites | Name | Points | Description
 ![]()| Rotating Ball |  |  
 ![]()| Ball Loucher  |  |  
 ![]()|  Gold |  |  
-![]()|  Gold |  |  
+![]()|  Gold |  | Explotes in contact with the Player 
 
 ## Enemies
 Sprites | Name | Points | Description
