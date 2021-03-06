@@ -23,22 +23,9 @@ The game takes several ideas from the movie "The Running Man": a cyber-punk dyst
 
 # Controls
 
-These are the different control inputs that the game have: 
+These are the different control inputs that the game have.
 
-* Start Button.
-
-* Button A.
-
-* Direction buttons "UP", "DOWN", "RIGHT", "LEFT".
-
-The START button is very generic and serves to pause the game while the user is playing, to advance among the differents intro screens and gives the possibility of add a new player. 
-
-The A button allows shooting at the direction you choose with the direction buttons, you can advance the differents screens when you aren't in game like the START button too. 
-
-Direction buttons are for control the player in game or to change the difficulty of the game (using "RIGHT" or "LEFT"), there is also the possibility of moving (or shooting) the player diagonally if we press two direction buttons at the same time (for example, if we press "UP" and "RIGHT" button the player will move diagonally up to the right).
-
-
-
+![](https://cdn.discordapp.com/attachments/813816743347617828/817803984894427176/1.png)
 ![](https://i.postimg.cc/wM6Vk70Y/snes-manda.png)
 
 ## [Go to the start](https://github.com/YunqianAo/Filosaurios/wiki/Design)
