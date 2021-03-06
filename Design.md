@@ -27,6 +27,7 @@ Sprites | Name | Points | Description
 
  
 # Gameplay
+The player enters the room from one of the entrances. There are four entrances in this room. Afterwards, enemies randomly appear from these entrances. The player will use shooting weapons to kill the enemies. The number of enemies increases with the number of rooms. Obstacles and gifts randomly appear in the room, which can be used to upgrade levels and change weapons. Player experience can be obtained by killing enemies. Each room will have a special enemy, which will be stronger than ordinary enemies, and the boss room will only have a boss.
 
 # Controls
 
