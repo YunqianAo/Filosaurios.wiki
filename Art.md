@@ -68,18 +68,17 @@ _Map of all the diferent routes_
 
 
 
-[Room tipe S](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_S):  Inicial room, its a TV show set.
+[Room tipe S](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_S)**:  Inicial room, its a TV show set.**
 
+[Room tipe A](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_A)**: Grey room with four doors**
 
-[Room tipe A](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_A): Grey room with four
+[Room tipe B](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_B)**: Grey room with four doors and a widow for a cayon enemy**
 
-[Room tipe B](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_B): 
+[Room tipe C](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_C)**: Purple room with four doors and two widow for a cayon enemy**
 
-[Room tipe C](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_C): 
+[Room tipe $](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_$)**: Orange and blue room with yellow moving lights**
 
-[Room tipe $](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Map/Map_$): 
-
-[Room tipe D](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Map/Map_Boss.png): 
+[Room tipe D](https://github.com/YunqianAo/Filosaurios/blob/main/Sprites/Map/Map_Boss.png)**: Grey room with tree doors and a broken wall where de boss apears**
 
 
 
