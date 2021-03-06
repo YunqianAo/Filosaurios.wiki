@@ -3,6 +3,9 @@
 * [Game Workflow](https://github.com/YunqianAo/Filosaurios/wiki/UI#game-workflow)
    
    * [Intro](https://github.com/YunqianAo/Filosaurios/wiki/UI#intro)
+https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/Intro
+  * [Intro](https://github.com/YunqianAo/Filosaurios/wiki/UI#intro)
+
    * [Main Menu](https://github.com/YunqianAo/Filosaurios/wiki/UI#main-menu)
    * [In Game](https://github.com/YunqianAo/Filosaurios/wiki/UI#in-game)
    * [Game Over](https://github.com/YunqianAo/Filosaurios/wiki/UI#game-over)
