@@ -23,7 +23,7 @@ The game takes several ideas from the movie "The Running Man": a cyber-punk dyst
 Sprites | Name | Points | Description
 --------------------- | ------------- | ------------- | ------------
 --------------------- | ------------- | ------------- | ------------
-![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/1.png)|  Gold | ghjkghjkghk | Gives points
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/z1.png)|  Gold | ghjkghjkghk | Gives points
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/2.png)|  Silver |  | Gives points 
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/3.png)|  Silver+Gold|  |  Gives points
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/4.png)|  Money |  |  Gives points
