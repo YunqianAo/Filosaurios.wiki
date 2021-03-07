@@ -45,15 +45,17 @@ Sprites | Name | Points | Description
 ## Enemies
 Sprites | Name | Points | Description
 --------------------- | ------------- | ------------- | ------------
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/green.gif" width="64" height="64" />| Unknown (Green Enemy) | 500 | Walks to the player and ataks at mele range
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/green.gif" width="64" height="64"  />| Unknown (Green Enemy) | 500 | Walks to the player and ataks at mele range
 <img src="" width="64" height="64" />|  Unknown (Pink Enemy) | 500 | Like the green enemy but walks faster
 <img src="" width="64" height="64" />|  Unknown (Bomberman) | 2350 | Moves in a square on the arena. If not killed explotes in **(Unknown)** seconds and fires 8 angled projectiles
 <img src="" width="64" height="64" />|  Unknown (Turret) | 5500 | Stationary enemy that shots bursts of 3 consecutive projectiles. Has a 180º angle
 <img src="" width="64" height="64" />| Unknown (Tank) | 500 | Moving enemy that shots bursts of 3 consecutive projectiles. Has a 360º angle
-<img src="" width="64" height="64" />|  Final Boss | Unknown |  Gives points
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/bos_1.png" width="270" height="270" /> |  Final Boss (without head) | Unknown | Only moves doesn't shoot
-<img src="https://im.ezgif.com/tmp/ezgif-1-79ab902d1db6.gif" width="64" height="64" />| Unknown (Killer Roomba) | None | Moves towards the player and hits on impact. Shows up if the player doesn't move to the next room in **(Unknown)** seconds.
-<img src="https://im2.ezgif.com/tmp/ezgif-2-2e6fa2390b82.gif" width="64" height="64" />| Mine | None | Explotes in contact with the Player  
+<img src="" width="64" height="64" />|  Final Boss | Unknown |  Moves horizontally and vertically. Spawn with 
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/mine.gif" width="270" height="270" /> |  Final Boss (without head) | Unknown | Only moves doesn't shoot
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/killer%20roomba.gif" width="64" height="64" />| Unknown (Killer Roomba) | None | Moves towards the player and hits on impact. Shows up if the player doesn't move to the next room in **(Unknown)** seconds.
+<img src="" width="64" height="64" />| Mine | None | Explotes in contact with the Player  
+
+
 
 # Controls
 
