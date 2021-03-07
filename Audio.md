@@ -17,12 +17,15 @@ Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to ch
 * [Eye Laser Boss](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Boss%20Battle%20Sounds/EyeLaser_Boss.wav)
 
 ## In-Game Sounds
+
 ### Basic Sounds
+
 * [Blood and Orange Shots](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Basic_Sounds/Blood_and_Orange_Balls.wav)
 * [Fat Enemy Explosion](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Basic_Sounds/FatEnemy_Explosion.wav)
 * [Red Arrows](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Basic_Sounds/RedArrows.wav)
 
 ### Extra Points Sounds
+
 * [End Point Count](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Extra_Points_Sounds/EndPointCount.wav)
 * [ End Point Count 2](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Extra_Points_Sounds/EndPointCount%202.wav)
 * [Money](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Extra_Points_Sounds/Money.wav)
@@ -33,7 +36,7 @@ Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to ch
 * [Grenades and Nuclear PowerUp](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Grenades_And_NuclearPowerup.wav)
 * [Grey Grenade PowerUp](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/GreyGrenade_PowerUp.wav)
 * [PowerUp Disappearing](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/PowerUp%20_Disappearing%20.wav)
-* [Shotgun PowerUp ( Blue)](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Shotgun_PowerUp%20(blue).wav)
+* [Shotgun PowerUp (Blue)](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Shotgun_PowerUp%20(blue).wav)
 * [Shuriken PowerUp](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Shuriken_PowerUp.wav)
 ### Weapons Sounds
 * [Grenade Launcher Shot](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Weapons_Sounds/GrenadeLauncher_Shot.wav)
@@ -41,12 +44,14 @@ Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to ch
 * [Rocket Launcher Shot](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Weapons_Sounds/RocketLauncher.wav)
 * [Shotgun Shot](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Weapons_Sounds/Shotgun_Shot.wav)
 * [Shuriken Wind](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Weapons_Sounds/Shuriken_Wind.wav)
-## Intro Sounds
 
+### Intro Sounds
+* [Title Animation](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Intro%20Sounds/Title%20animation.wav)
+* [Title Animation 2 and First Message](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Intro%20Sounds/Title%20animation%202%20and%20first%20message.wav)
 
+### Logo Sound
 
-
-## Logo Sound
+* [Acclaim Logo Sound](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Logo_Sound/Acclaim%20Logo.wav)
 
 
 
