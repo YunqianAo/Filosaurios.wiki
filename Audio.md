@@ -11,7 +11,7 @@ Circuit 1|[Circuit 1 Theme](https://github.com/YunqianAo/Filosaurios/blob/main/A
 
 # SFX - List of effects
 ## General Sounds Folder
-Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to check the entire SDX folder
+Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to check the entire SFX folder
 ## Boss Battle Sounds
 * [Boss Explosion](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Boss%20Battle%20Sounds/ExplosionBoss_and_Message.wav)
 * [Eye Laser Boss](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Boss%20Battle%20Sounds/EyeLaser_Boss.wav)
@@ -54,9 +54,9 @@ Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to ch
 
 * [Acclaim Logo Sound](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Logo_Sound/Acclaim%20Logo.wav)
 
+## General Voices Folder
 
-
-
+Click  to check the entire Voices folder
 
 Audio (10%):
 - Music: List of each music track with a screenshot of the area where it plays (use ogg format).
