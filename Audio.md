@@ -10,9 +10,21 @@ Circuit 1|[Circuit 1 Theme](https://github.com/YunqianAo/Filosaurios/blob/main/A
 
 
 # SFX - List of effects
+## General Sounds Folder
+Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to check the entire SDX folder
+## Boss Battle Sounds
+* [Boss Explosion](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Boss%20Battle%20Sounds/ExplosionBoss_and_Message.wav)
+* [Eye Laser Boss](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Boss%20Battle%20Sounds/EyeLaser_Boss.wav)
+
+## In-Game Sounds
 
 
 
+## Intro Sounds
+
+
+
+## Logo Sound
 
 
 
