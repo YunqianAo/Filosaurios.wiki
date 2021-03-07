@@ -23,6 +23,7 @@ Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to ch
 * [Blood and Orange Shots](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Basic_Sounds/Blood_and_Orange_Balls.wav)
 * [Fat Enemy Explosion](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Basic_Sounds/FatEnemy_Explosion.wav)
 * [Red Arrows](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Basic_Sounds/RedArrows.wav)
+* [Player dies by laser](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Basic_Sounds/PlayerDieByLaser.wav)
 
 ### Extra Points Sounds
 
