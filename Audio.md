@@ -84,4 +84,4 @@ Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/Voices) to
 * [I buy that for a dollar! - Entry Final Boss](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Presenter%20Voice/Boss/Voice%20-%20I%20buy%20that%20for%20a%20dollar!_EntryFinalBoss.wav)
 * [Good luck! - Entry Second Room (Part 1)](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Presenter%20Voice/Second%20Room/Voice%20-%20Good%20luck!_EntrySecondRoom.wav)
 * [You'll need it! - Entry Second Room (Part 2)](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Presenter%20Voice/Second%20Room/Voice%20-%20You'll%20need%20it!_EntrySecondRoom.wav)
-## [Go to the start](https://github.com/YunqianAo/Filosaurios/wiki/Audio)
+> Return [Home](https://github.com/YunqianAo/Filosaurios/wiki/Audio)
