@@ -26,6 +26,10 @@ Here you can find the different web pages that we have used for our wiki!
 
 ## ART SECTION
 
-* 
+* https://www.vg-resource.com/thread-23507-post-656230.html#pid656230
 
-* 
+* http://snescodes.blogspot.com/
+
+* http://playingwithsuperpower.com/super-smash-tv-review-snes/
+
+*https://gamesdb.launchbox-app.com/games/images/5591
