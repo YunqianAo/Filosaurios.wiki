@@ -2,13 +2,13 @@
 * [Game Music](https://github.com/YunqianAo/Filosaurios/wiki/Audio#game-music)
 * [SFX - List of effects](https://github.com/YunqianAo/Filosaurios/wiki/Audio#sfx---list-of-effects)
     * [General Sounds Folder](https://github.com/YunqianAo/Filosaurios/wiki/Audio#general-sounds-folder)
-* [In-Game Sounds](https://github.com/YunqianAo/Filosaurios/wiki/Audio#in-game-sounds)  
-* [Intro Sounds](https://github.com/YunqianAo/Filosaurios/wiki/Audio#intro-sounds)   
-* [Logo Sounds](https://github.com/YunqianAo/Filosaurios/wiki/Audio#logo-sound)
+    * [In-Game Sounds](https://github.com/YunqianAo/Filosaurios/wiki/Audio#in-game-sounds)  
+    * [Intro Sounds](https://github.com/YunqianAo/Filosaurios/wiki/Audio#intro-sounds)   
+    * [Logo Sounds](https://github.com/YunqianAo/Filosaurios/wiki/Audio#logo-sound)
 * [General Voices Folder](https://github.com/YunqianAo/Filosaurios/wiki/Audio#general-voices-folder)
-* [Menu Voices](https://github.com/YunqianAo/Filosaurios/wiki/Audio#menu-voices)  
-* [[In-Game Voices](https://github.com/YunqianAo/Filosaurios/wiki/Audio#in-game-voices)   
-* [Presenter Voices](https://github.com/YunqianAo/Filosaurios/wiki/Audio#presenter-voices)
+    * [Menu Voices](https://github.com/YunqianAo/Filosaurios/wiki/Audio#menu-voices)  
+    * [In-Game Voices](https://github.com/YunqianAo/Filosaurios/wiki/Audio#in-game-voices)   
+    * [Presenter Voices](https://github.com/YunqianAo/Filosaurios/wiki/Audio#presenter-voices)
 ***
 # Game Music
 
