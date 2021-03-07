@@ -26,15 +26,23 @@ Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to ch
 * [End Point Count](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Extra_Points_Sounds/EndPointCount.wav)
 * [ End Point Count 2](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Extra_Points_Sounds/EndPointCount%202.wav)
 * [Money](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Extra_Points_Sounds/Money.wav)
+
 ### PowerUp Sounds
+
 * [Eye PowerUp](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Eye_PowerUp.wav)
 * [Grenades and Nuclear PowerUp](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Grenades_And_NuclearPowerup.wav)
 * [Grey Grenade PowerUp](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/GreyGrenade_PowerUp.wav)
 * [PowerUp Disappearing](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/PowerUp%20_Disappearing%20.wav)
 * [Shotgun PowerUp ( Blue)](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Shotgun_PowerUp%20(blue).wav)
 * [Shuriken PowerUp](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Shuriken_PowerUp.wav)
-
+### Weapons Sounds
+* [Grenade Launcher Shot](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Weapons_Sounds/GrenadeLauncher_Shot.wav)
+* [Pistol Shot](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Weapons_Sounds/Pistol_Shot.wav)
+* [Rocket Launcher Shot](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Weapons_Sounds/RocketLauncher.wav)
+* [Shotgun Shot](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Weapons_Sounds/Shotgun_Shot.wav)
+* [Shuriken Wind](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Weapons_Sounds/Shuriken_Wind.wav)
 ## Intro Sounds
+
 
 
 
