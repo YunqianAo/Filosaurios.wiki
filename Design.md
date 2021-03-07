@@ -50,10 +50,10 @@ Sprites | Name | Points | Description
 <img src="" width="64" height="64" />|  Unknown (Bomberman) | 2350 | Moves in a square on the arena. If not killed explotes in **(Unknown)** seconds and fires 8 angled projectiles
 <img src="" width="64" height="64" />|  Unknown (Turret) | 5500 | Stationary enemy that shots bursts of 3 consecutive projectiles. Has a 180º angle
 <img src="" width="64" height="64" />| Unknown (Tank) | 500 | Moving enemy that shots bursts of 3 consecutive projectiles. Has a 360º angle
-<img src="" width="64" height="64" />|  Final Boss | Unknown |  Moves horizontally and vertically. Spawn with 
-<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/mine.gif" width="270" height="270" /> |  Final Boss (without head) | Unknown | Only moves doesn't shoot
+![]()|  Final Boss | Unknown |  Moves horizontally and vertically. Spawn with 
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/bos_1.png) |  Final Boss (without head) | Unknown | Only moves doesn't shoot
 <img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/killer%20roomba.gif" width="64" height="64" />| Unknown (Killer Roomba) | None | Moves towards the player and hits on impact. Shows up if the player doesn't move to the next room in **(Unknown)** seconds.
-<img src="" width="64" height="64" />| Mine | None | Explotes in contact with the Player  
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/mine.gif" width="64" height="64" />| Mine | None | Explotes in contact with the Player 
 
 
 
