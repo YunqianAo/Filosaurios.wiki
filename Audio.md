@@ -17,8 +17,22 @@ Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to ch
 * [Eye Laser Boss](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Boss%20Battle%20Sounds/EyeLaser_Boss.wav)
 
 ## In-Game Sounds
+### Basic Sounds
+* [Blood and Orange Shots](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Basic_Sounds/Blood_and_Orange_Balls.wav)
+* [Fat Enemy Explosion](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Basic_Sounds/FatEnemy_Explosion.wav)
+* [Red Arrows](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Basic_Sounds/RedArrows.wav)
 
-
+### Extra Points Sounds
+* [End Point Count](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Extra_Points_Sounds/EndPointCount.wav)
+* [ End Point Count 2](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Extra_Points_Sounds/EndPointCount%202.wav)
+* [Money](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Extra_Points_Sounds/Money.wav)
+### PowerUp Sounds
+* [Eye PowerUp](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Eye_PowerUp.wav)
+* [Grenades and Nuclear PowerUp](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Grenades_And_NuclearPowerup.wav)
+* [Grey Grenade PowerUp](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/GreyGrenade_PowerUp.wav)
+* [PowerUp Disappearing](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/PowerUp%20_Disappearing%20.wav)
+* [Shotgun PowerUp ( Blue)](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Shotgun_PowerUp%20(blue).wav)
+* [Shuriken PowerUp](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/PowerUps_Sounds/Shuriken_PowerUp.wav)
 
 ## Intro Sounds
 
