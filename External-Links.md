@@ -32,4 +32,4 @@ Here you can find the different web pages that we have used for our wiki!
 
 * http://playingwithsuperpower.com/super-smash-tv-review-snes/
 
-*https://gamesdb.launchbox-app.com/games/images/5591
+* https://gamesdb.launchbox-app.com/games/images/5591
