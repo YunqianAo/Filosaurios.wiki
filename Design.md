@@ -9,6 +9,8 @@
 
 * [Gameplay](https://github.com/YunqianAo/Filosaurios/wiki/Design#gameplay)
 
+   * [Mechanics](https://github.com/YunqianAo/Filosaurios/wiki/Design#mechanics)
+
 * [Controls](https://github.com/YunqianAo/Filosaurios/wiki/Design#controls)
 ***
 
