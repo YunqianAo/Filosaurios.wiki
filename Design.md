@@ -45,7 +45,7 @@ Sprites | Name | Points | Description
 ## Enemies
 Sprites | Name | Points | Description
 --------------------- | ------------- | ------------- | ------------
-<img src="https://im.ezgif.com/tmp/ezgif-1-a40ed0bf9663.gif" width="64" height="64" />| Unknown (Green Enemy) | 500 | Walks to the player and ataks at mele range
+<img src="https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/green.gif" width="64" height="64" />| Unknown (Green Enemy) | 500 | Walks to the player and ataks at mele range
 <img src="" width="64" height="64" />|  Unknown (Pink Enemy) | 500 | Like the green enemy but walks faster
 <img src="" width="64" height="64" />|  Unknown (Bomberman) | 2350 | Moves in a square on the arena. If not killed explotes in **(Unknown)** seconds and fires 8 angled projectiles
 <img src="" width="64" height="64" />|  Unknown (Turret) | 5500 | Stationary enemy that shots bursts of 3 consecutive projectiles. Has a 180º angle
