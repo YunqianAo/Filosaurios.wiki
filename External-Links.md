@@ -4,6 +4,14 @@ Here you can find the different web pages that we have used for our wiki!
 
 * https://es.wikipedia.org/wiki/Smash_TV
 
+## GENERAL ANALYSIS SECTION
+
+* https://en.wikipedia.org/wiki/Total_Carnage
+
+* https://es.wikipedia.org/wiki/Narc_(videojuego)
+
+* 
+
 ## DESIGN SECTION 
 
 * 
