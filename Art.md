@@ -52,7 +52,7 @@ To see the Effects sprites, [clic Here](https://github.com/YunqianAo/Filosaurios
 
 To ripp the sprites we used the Zsnes emulator with vSNES, which has a tool to see background and sprites fom a save state of the Zsnes emulator.
 
-![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Sin%20t%C3%ADtulo.png)
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/sprite%20riping.png)
 
 # Level art
 
@@ -60,11 +60,11 @@ The level its composed of a total of 10 different rooms that are connected, that
 
 _Map of all the diferent routes_
 
-![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Map_Path.png)
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/Map_Path.png)
 
 **The map of the difent types of room**
 
-![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Sprite%20ripping%20and%20others/Map_Leters_1.png)
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/Map_Leters_1.png)
 
 
 
