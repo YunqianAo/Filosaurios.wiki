@@ -14,7 +14,7 @@ Here you can find the different web pages that we have used for our wiki!
 
 ## DESIGN SECTION 
 
-* 
+* https://es.wikipedia.org/wiki/Super_Nintendo
 
 * 
 
