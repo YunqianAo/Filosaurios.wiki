@@ -88,4 +88,4 @@ These are the different control inputs that the game have.
 ![](https://cdn.discordapp.com/attachments/813816743347617828/817803984894427176/1.png)
 ![](https://i.postimg.cc/wM6Vk70Y/snes-manda.png)
 
-## [Go to the start](https://github.com/YunqianAo/Filosaurios/wiki/Design)
+> Return [Home](https://github.com/YunqianAo/Filosaurios/wiki/Audio)
