@@ -75,6 +75,8 @@ As for the mechanics, there is not much to worry about, the player must master t
 
 On the other hand we could talk about power ups, the player should know when to take one and when to wait to use it at the perfect time. You should also know what each one is for, so that you can take advantage of them much more.
 
+You can see the description of each item or enemy at the [analysis of each level](https://github.com/YunqianAo/Filosaurios/wiki/Design#analysis-of-each-level).
+
 # Controls
 
 
