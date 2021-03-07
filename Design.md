@@ -65,9 +65,11 @@ Sprites | Name | Points | Description
 # Gameplay
 ![](https://cdn.mos.cms.futurecdn.net/b25066c138959c0160a1b3638f9f0b49-1200-80.jpg)
 
-The player enters the room from one of the entrances. There are four entrances in this room. Afterwards, enemies randomly appear from these entrances. The player will use shooting weapons to kill the enemies. The number of enemies increases with the number of rooms. Obstacles and gifts randomly appear in the room, which can be used to upgrade levels and change weapons. Player experience can be obtained by killing enemies. Each room will have a special enemy, which will be stronger than ordinary enemies, and the boss room will only have a boss.
+The player enters the room from one of the entrances. There are four entrances in this room. Afterwards, enemies randomly appear from these entrances. The player will use shooting weapons to kill the enemies. The number of enemies increases with the number of rooms. Obstacles and gifts randomly appear in the room, which can be used to upgrade levels and change weapons. The gifts obtained will add points at the end of the level. Player experience can be obtained by killing enemies. Each room will have a special enemy, which will be stronger than ordinary enemies, and the boss room will only have a boss.
 
 Eventually we can access a special "bonus" room, which will allow us to collect many more points than normal rooms, normal enemies will appear but in a greater quantity.
+
+Another aspect is that the player cannot wait in the room that he has already completed, since an enemy will appear after a few seconds that will chase him until he is killed.
 
 ## Mechanics 
 
