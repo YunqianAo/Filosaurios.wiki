@@ -7,7 +7,9 @@
 
 ![](https://static.wikia.nocookie.net/logopedia/images/e/e1/Super_Smash_T_V_%28World%29.png/revision/latest?cb=20140310140128)
 
-![](https://lh3.googleusercontent.com/proxy/cLSWlfKr52xRkH-Iy1hZrl7gplayO_zicf23p-ktdw7g4-hFyQ0BR8Ya6XhY5ocSJQXiefbjD9JK1spEY2GMQ1N30qJXPHa4G5oOquKu1idQ7wvD7WRGs6T502e20Ma6pZXA)
+The game "Super Smash TV" was created in 1990 by the Acclaim company and later transferred to the super NES and other consoles in 1991.
+
+The game is about two contestants who are in a television program where violence has taken control, they must advance through different rooms fighting against multiple enemies until they reach the final boss.
 
 # Team Members
 **Yunqian Ao:**   [Yunqian Ao](https://github.com/YunqianAo)
