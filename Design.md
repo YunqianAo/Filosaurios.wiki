@@ -52,7 +52,7 @@ Sprites | Name | Points | Description
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/red.png)|  Unknown (Bomberman) | 2350 | Moves in a square on the arena. If not killed explotes in **(Unknown)** seconds and fires 8 angled projectiles
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/Turret.png)|  Unknown (Turret) | 5500 | Stationary enemy that shots bursts of 3 consecutive projectiles. Has a 180º angle
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/tank.png)| Unknown (Tank) | 500 | Moving enemy that shots bursts of 3 consecutive projectiles. Has a 360º angle
-![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/bos_2.png)|  Final Boss | Unknown |  Moves horizontally and vertically. Spawn with 
+![]()|  Final Boss | Unknown |  Moves horizontally and vertically. Spawns with 2 Turret enemies in the front. To attak shots lasers 
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/bos_1.png) |  Final Boss (without head) | Unknown | Only moves doesn't shoot
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/killer%20roomba.gif)| Unknown (Killer Roomba) | None | Moves towards the player and hits on impact. Shows up if the player doesn't move to the next room in **(Unknown)** seconds.
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/mine.gif)| Mine | None | Explotes in contact with the Player  
