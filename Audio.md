@@ -55,8 +55,27 @@ Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to ch
 * [Acclaim Logo Sound](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Logo_Sound/Acclaim%20Logo.wav)
 
 ## General Voices Folder
+Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/Voices) to check the entire Voices folder
 
-Click  to check the entire Voices folder
+## Menu Voices
+
+* [Good Luck! - Accept Option](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/Menu%20Voice/Voice%20-%20Good%20luck!%20_AcceptOption%20.wav)
+* [Selecting Difficulty](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/Menu%20Voice/Voice%20-%20YEAH!_SelectingDifficulty.wav)
+
+## In-Game Voices
+
+* [Go! - Entry First Room](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20Go!_Entry.wav)
+* [Let's go! - Finish room](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20Let's%20go!_FinishRoom.wav)
+* [YEAH! - Take Gift](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20YEAH!_TakeGift.wav)
+* [Woo! - Take PowerUp and Take gift (2)](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20Woo!_TakeGift2_And_PowerUp.wav)
+* [ Bingo ! - Take SmartBomb and Take Gift (3)](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20Bingo!_TakeGift3_And_SmartBomb.wav)
+* [Umm.. - Harm Enemy](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20Umm.._Harm_enemy.wav)
+* [Uggh! - Harm Enemy 2](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20Uggh!_HarmEnemy2.wav)
+* [Uggh.. - Player Die](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20Uggh.._PlayerDie.wav)
+* [OOOAAARRRG!!! - Harm Boss](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20OOOAAARRRG!!!_HarmMutoidMan.wav)
+* [Ten Seconds! - Insert Credits](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20Ten%20seconds!_InsertCredits.wav)
+* [No way! - Entering Headless Boss Phase](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20No%20way!_EnteringHeadlessBossPhase.wav)
+
 
 Audio (10%):
 - Music: List of each music track with a screenshot of the area where it plays (use ogg format).
