@@ -128,5 +128,4 @@ When we get a power-up, the square where the lives are indicated changes to show
 You can find the spritesheet [here](https://github.com/YunqianAo/Filosaurios/tree/main/Sprites/UI).
 
 
-## [Go to the start](https://github.com/YunqianAo/Filosaurios/wiki/UI)
-
+> Return [Home](https://github.com/YunqianAo/Filosaurios/wiki/Audio)
