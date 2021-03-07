@@ -5,6 +5,7 @@
 * [Analysis Of Each Level](https://github.com/YunqianAo/Filosaurios/wiki/Design#analysis-of-each-level)
 
    * [Items](https://github.com/YunqianAo/Filosaurios/wiki/Design#items)
+   * [Enemies](https://github.com/YunqianAo/Filosaurios/wiki/Design#enemies)
 
 * [Gameplay](https://github.com/YunqianAo/Filosaurios/wiki/Design#gameplay)
 
