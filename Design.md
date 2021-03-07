@@ -37,10 +37,10 @@ Sprites | Name | Points | Description
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a3.png)|  Invincibility Field | None | Gives the player a green circle around them that explodes ever everything at contact. Lasts **(Unknown)** seconds
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a4.png)|  Key | None |  Unknown
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a5.png)|  Smart Bomb | None |  Kills every enemy in the screen
-![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a6.png)|  Speed Bosst | None |  Bosst the speed of the player
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a6.png)|  Speed Bosst | None |  Boost the speed of the player
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a7.png)|  Shotgun | None |  Changes de player weapon to one that fires 3 angled projectiles. Has a limited shots
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a8.png)|  Orbitting Blades | None |  Surrounds the player with 5 Orbitting Blades that kill everything at contact. They disapear individually with a few impacts
-![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a9.png)|  Granade laucher | None |  Changes de player weapon to one that fires angled granades limited range. Has a limited shots
+![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a9.png)|  Grenade laucher | None |  Changes de player weapon to one that fires angled granades limited range. Has a limited shots
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a10.png)|  Rocket laucher | None |  Changes de player weapon to one that fires rockets. Has a limited shots
 ![](https://raw.githubusercontent.com/YunqianAo/Filosaurios/main/Sprites/Wiki/a11.png)|  Live UP | None | Gives a live to the player
 
