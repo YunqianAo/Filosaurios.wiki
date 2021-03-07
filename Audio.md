@@ -77,9 +77,4 @@ Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/Voices) to
 * [No way! - Entering Headless Boss Phase](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Voices/In-Game%20Voice/Voice%20-%20No%20way!_EnteringHeadlessBossPhase.wav)
 
 
-Audio (10%):
-- Music: List of each music track with a screenshot of the area where it plays (use ogg format).
-- FX: List of effects that the game use and the events that fire them (use wav format).
-- Individual links to all the files in wav and ogg format 
-
 ## [Go to the start](https://github.com/YunqianAo/Filosaurios/wiki/Audio)
