@@ -3,6 +3,10 @@
 # Game Music
 
 
+Level | Music | Screenshot
+--------------------- | ------------- | -------------
+Title          | [Title Screen Theme](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Music/Title%20Screen.ogg)|  ![](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Music/images/Title%20screen.png)
+Circuit 1|[Circuit 1 Theme](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Music/Circuit%20Theme%2001.ogg)|![](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/Music/images/circuit%201.png)
 
 
 # SFX - List of effects
