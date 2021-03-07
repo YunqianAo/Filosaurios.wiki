@@ -71,7 +71,9 @@ Eventually we can access a special "bonus" room, which will allow us to collect 
 
 ## Mechanics 
 
+As for the mechanics, there is not much to worry about, the player must master the ability to move while shooting, and the difficulty of this would be to coordinate the buttons well so as not to get confused since it shoots directionally with different buttons.
 
+On the other hand we could talk about power ups, the player should know when to take one and when to wait to use it at the perfect time. You should also know what each one is for, so that you can take advantage of them much more.
 
 # Controls
 
