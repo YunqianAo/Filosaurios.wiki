@@ -4,6 +4,10 @@ Here you can find the different web pages that we have used for our wiki!
 
 * https://es.wikipedia.org/wiki/Smash_TV
 
+## DESIGN SECTION 
+
+## ART SECTION
+
 ## AUDIO SECTION 
 
 * https://www.sounds-resource.com/arcade/smashtv/sound/18892/
