@@ -16,8 +16,6 @@ Here you can find the different web pages that we have used for our wiki!
 
 * https://es.wikipedia.org/wiki/Super_Nintendo
 
-* 
-
 ## AUDIO SECTION 
 
 * https://www.sounds-resource.com/arcade/smashtv/sound/18892/
