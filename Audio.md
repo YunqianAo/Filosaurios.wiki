@@ -45,11 +45,11 @@ Click [here](https://github.com/YunqianAo/Filosaurios/tree/main/Audio/SFX) to ch
 * [Shotgun Shot](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Weapons_Sounds/Shotgun_Shot.wav)
 * [Shuriken Wind](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/In-Game%20Sounds/Weapons_Sounds/Shuriken_Wind.wav)
 
-### Intro Sounds
+## Intro Sounds
 * [Title Animation](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Intro%20Sounds/Title%20animation.wav)
 * [Title Animation 2 and First Message](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Intro%20Sounds/Title%20animation%202%20and%20first%20message.wav)
 
-### Logo Sound
+## Logo Sound
 
 * [Acclaim Logo Sound](https://github.com/YunqianAo/Filosaurios/blob/main/Audio/SFX/Logo_Sound/Acclaim%20Logo.wav)
 
