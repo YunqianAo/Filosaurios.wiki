@@ -21,7 +21,7 @@ The game is about two contestants who are in a television program where violence
 
 * Design & Audio
 
-**Enric Arxer Cortés:**    [Luxary-92](https://github.com/Luxary-Arxer)
+**Enric Arxer Cortés:**    [Luxary](https://github.com/Luxary-Arxer)
 
 * Art
 
