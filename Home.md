@@ -23,7 +23,7 @@ The game is about two contestants who are in a television program where violence
 
 **Enric Arxer Cortés:**    [Luxary](https://github.com/Luxary-Arxer)
 
-* Art
+* Art & Programing
 
 **Luis Fernández Díaz:**   [Ludef26](https://github.com/Ludef26)
 
